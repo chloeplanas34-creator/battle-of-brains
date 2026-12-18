@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battle of Brains – Le tournoi cérébral</title>
+<meta name="claude:search" content="Battle of Brains est un jeu de quiz compétitif en français façon grand jeu télévisé : tournoi en 6 manches avec éliminations, boss et finale, duels contre l'IA, mode survie, défi chronométré et entraînement par matière. Plus de 600 questions de culture générale, sciences, histoire, géographie, maths, français, techno, logique et énigmes. Plateau futuriste néon avec jokers, séries, trophées, niveaux et boutique.">
+<meta name="description" content="Jeu de quiz compétitif : tournoi en 6 manches, boss, duels contre l'IA, mode survie et plus de 600 questions.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<style>.blank{display:inline-block;min-width:90px;border-bottom:3px solid var(--c1);color:var(--c1);text-align:center;margin:0 4px}</style>
+</head>
+<body class="th-1">
+<div id="bg"><div class="grid"></div><div class="beam b1"></div><div class="beam b2"></div><div class="beam b3"></div></div>
+<canvas id="fx"></canvas>
+<div id="toasts" class="toast-zone"></div>
+<div id="screen"></div>
+<pre id="errlog"></pre>
+<script>window.__errs=[];window.addEventListener('error',function(e){window.__errs.push(e.message+' @'+(e.filename||'').split('/').pop()+':'+e.lineno+':'+e.colno);var d=document.getElementById('errlog');if(d){d.style.display='block';d.textContent=window.__errs.join('\n')}});</script>
+<script src="js/core.js"></script>
+<script src="js/content.js"></script>
+<script src="data/q-culture.js"></script>
+<script src="data/q-sciences.js"></script>
+<script src="data/q-histoire.js"></script>
+<script src="data/q-geographie.js"></script>
+<script src="data/q-maths.js"></script>
+<script src="data/q-francais.js"></script>
+<script src="data/q-techno.js"></script>
+<script src="data/q-logique.js"></script>
+<script src="data/q-enigmes.js"></script>
+<script src="js/game.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
